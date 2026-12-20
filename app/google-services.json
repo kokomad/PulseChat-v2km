@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "875313607099",
+    "project_id": "chatplaus-25287",
+    "storage_bucket": "chatplaus-25287.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875313607099:android:538be239c0dd8bfeb6149e",
+        "android_client_info": {
+          "package_name": "com.pulsechat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "875313607099-28g0e4bflccmuk0h7c116h2re19a9vnn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhnN7J6SBo9NTm-rUYoQ4IvXPeCnnqC44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "875313607099-28g0e4bflccmuk0h7c116h2re19a9vnn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
